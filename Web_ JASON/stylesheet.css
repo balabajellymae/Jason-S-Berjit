@@ -1,0 +1,30 @@
+body {
+	background-color: pink
+	front-family: Arial, sans-serif;
+}
+
+h1 {
+	text-align: center;
+	color: #E77FC7;
+}
+
+h3 {
+	text-align: center;
+}
+
+div {
+	display: flex;
+	background-color: #1D7D4F
+	Width: 1000px;
+	margin: 0 auto;
+	padding: 20px;
+	border-radius: 15px;
+
+}
+button {
+	display: block;
+	margin: 20px;
+	padding: 20px;
+	border-radius: 35px;
+	background-color: blue;
+{		
